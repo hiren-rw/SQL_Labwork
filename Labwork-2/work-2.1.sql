@@ -75,7 +75,7 @@ select * from sales order by sale_date desc;
 select * from sales order by category, price desc;
 
 -- Q.8: GROUP BY AND HAVING CLAUSE USE CASES
-# 8.1: Total revenue for each category
+#employeesproducts 8.1: Total revenue for each category
 select category, sum(price*quantity_sold) as Total_Revenue 
 from sales group by category;
 
